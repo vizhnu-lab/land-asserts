@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residential Land for Sale</title>
+    <style>         body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Arial', sans-serif;
+            overflow: auto; /* allow scrolling instead of hiding overflow */
+            background-color: #000000;
+            color: white;
+        }         .overlay {             height: 100%;             width: 100%;             color: white;             text-align: center;             padding: 20px;
+            overflow-y: auto; /* Allow vertical scrolling if content overflows */             box-sizing: border-box;
+        }
+        .container {             position: relative;             z-index: 2;
+        }         h1 {
+            font-size: 3em;             margin-top: 0;             color: #FFD700; /* Gold color */
+        }         .description {             margin-top: 20px;             font-size: 1.2em;
+            color: #FFD700; /* Gold color */
+        }
+        .land-details {             display: flex;             flex-wrap: wrap;             justify-content: center;             margin-top: 20px;
+        }         .land-item {
+            background: rgba(255, 255, 255, 0.9);             border-radius: 10px;             margin: 20px;             padding: 20px;             width: calc(33% - 40px);             color: black;             text-align: left;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);             transition: transform 0.2s;             box-sizing: border-box;
+        }
+        .land-item:hover {
+            transform: translateY(-10px);
+        }
+        .land-item img {             width: 100%;             height: 200px;             object-fit: cover;             border-radius: 10px;
+        }
+        .land-item h3 {             margin: 10px 0;
+            color: #2E8B57; /* Sea green color */
+        }         .land-item p {             margin: 10px 0;
+            color: #555; /* Dark grey color */
+        }         .button {             display: inline-block;             margin-top: 20px;             padding: 10px 20px;
+            background-color: #FFD700; /* Gold color */             color: black;             text-decoration: none;             border-radius: 5px;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        .button:hover {
+            background-color: #DAA520; /* Darker gold color */
+        }
+        @media screen and (max-width: 768px) {
+            .land-item {
+                width: calc(50% - 40px);
+            }
+        }
+        @media screen and (max-width: 480px) {
+            .land-item {
+                width: calc(100% - 40px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <div class="container">
+            <h1>Residential Land for Sale</h1>
+            <p class="description">Explore our available residential land. Perfect for building your dream home or investment property.</p>
+            <div class="land-details">
+                <div class="land-item">
+                    <img src="2.jpg" alt="Residential Land 1">
+                    <h3>Land Parcel 1</h3>
+                    <p>Size: 1 acre<br>Location: miyapur,1-46<br>Description: 
+Beautiful residential lot with scenic views and access to utilities.</p>
+                    <a href="contactus.html" class="button">Contact Us</a>
+                </div>
+                <div class="land-item">
+                    <img src="1.jpg" alt="Residential Land 2">
+                    <h3>Land Parcel 2</h3>
+                    <p>Size: 2 acres<br>Location: sangareddy<br>Description: 
+Spacious lot in a quiet neighborhood, perfect for a family home.</p>
+                    <a href="contactus.html" class="button">Contact Us</a>
+                </div>
+                <div class="land-item">
+                    <img src="4.jpg" alt="Residential Land 3">
+                    <h3>Land Parcel 3</h3>
+                    <p>Size: 1.5 acres<br>Location: suryapet<br>Description: Prime 
+location with easy access to schools and shopping centers.</p>
+                    <a href="contactus.html" class="button">Contact Us</a>
+                </div>
+                <div class="land-item">
+                    <img src="33.jpg" alt="Residential Land 4">
+                    <h3>Land Parcel 4</h3>
+                    <p>Size: 2.5 acres<br>Location: kharmanghat,<br>Description: 
+Ideal for a luxury home, with mature trees and a large yard.</p>
+                    <a href="contactus.html" class="button">Contact Us</a>
+                </div>
+            </div>
+        </div>
+        <div class="back-link">
+            <a href="index.html" class="button">Back to Homepage</a>
+        </div>
+    </div>
+</body>
+</html>

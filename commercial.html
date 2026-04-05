@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Land for Sale</title>
+    <style>         body, html {             margin: 0;             padding: 0;             height: 100%;
+            font-family: 'Arial', sans-serif;             overflow: hidden; /* Prevent scrolling */
+            background-color: #000000; /* Pure black background color */
+            color: white; /* Default text color to white */
+        }         .overlay {             height: 100%;             width: 100%;             color: white;             text-align: center;             padding: 20px;
+            overflow-y: auto; /* Allow vertical scrolling if content overflows */             box-sizing: border-box;
+        }
+        .container {             position: relative;             z-index: 2;
+        }         h1 {
+            font-size: 3em;             margin-top: 0;
+            color: #FFD700; /* Gold color */
+        }         .description {             margin-top: 20px;             font-size: 1.2em;
+            color: #FFD700; /* Gold color */
+        }
+        .land-details {             display: flex;             flex-wrap: wrap;             justify-content: center;             margin-top: 20px;
+        }         .land-item {
+            background: rgba(255, 255, 255, 0.9);             border-radius: 10px;             margin: 20px;             padding: 20px;             width: calc(33% - 40px);             color: black;             text-align: left;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);             transition: transform 0.2s;             box-sizing: border-box;
+        }
+        .land-item:hover {
+            transform: translateY(-10px);
+        }
+        .land-item img {             width: 100%;             height: 200px;             object-fit: cover;             border-radius: 10px;
+        }
+        .land-item h3 {             margin: 10px 0;
+            color: #2E8B57; /* Sea green color */
+        }         .land-item p {             margin: 10px 0;
+            color: #555; /* Dark grey color */
+        }         .button {             display: inline-block;             margin-top: 20px;             padding: 10px 20px;
+            background-color: #FFD700; /* Gold color */             color: black;             text-decoration: none;             border-radius: 5px;             font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        .button:hover {
+            background-color: #DAA520; /* Darker gold color */
+        }
+        @media screen and (max-width: 768px) {
+            .land-item {
+                width: calc(50% - 40px);
+            }
+        }
+        @media screen and (max-width: 480px) {
+            .land-item {
+                width: calc(100% - 40px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <form action="contactus.html">
+    <div class="overlay">
+        <div class="container">
+            <h1>Commercial Land for Sale</h1>
+            <p class="description">Explore our available commercial land. Perfect for business, retail, or investment opportunities.</p>
+            <div class="land-details">
+                <div class="land-item">
+                    <img src="img2.jpg" alt="Commercial Land 1">
+                    <h3>Commercial Parcel 1</h3>
+                    <p>Size: 10 acres<br>Location: kharimnagar<br>Description: Prime commercial land in the heart of the city, ideal for retail or office 
+space.</p>
+                    <a href="contactus.html" class="button">Contact Us</a>
+                </div>
+                <div class="land-item">
+                    <img src="imgr.jpeg" alt="Commercial Land 2">
+                    <h3>Commercial Parcel 2</h3>
+                    <p>Size: 15 acres<br>Location: vikarabad<br>Description: Perfect for tech company headquarters, with excellent connectivity and infrastructure.</p>
+                    <a href="contactus.html" class="button">Contact Us</a>
+                </div>
+                <div class="land-item">
+                    <img src="img3.jpg" alt="Commercial Land 3">
+                    <h3>Commercial Parcel 3</h3>
+                    <p>Size: 8 acres<br>Location: ramanthapur<br>Description: Ideal for a shopping center, located in a high-traffic area with great visibility.</p>
+                    <a href="contactus.html" class="button">Contact Us</a>
+                </div>
+                <div class="land-item">
+                    <img src="imge1.jpg" alt="Commercial Land 4">
+                    <h3>Commercial Parcel 4</h3>
+                    <p>Size: 12 acres<br>Location: supertown<br>Description: Suitable for mixed-use development, with easy access to public transportation.</p>
+                    <a href="contactus.html" class="button">Contact Us</a>
+                </div>
+            </div>
+            <div class="back-link">
+                <a href="index.html" class="button">Back to Homepage</a>
+            </div>
+        </div>
+    </div>
+</form>
+</body>
+</html>
